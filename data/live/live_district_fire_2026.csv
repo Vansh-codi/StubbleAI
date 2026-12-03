@@ -1238,6 +1238,8 @@ date,state,district,fire_count
 2026-11-30,Punjab,Hoshiarpur,1
 2026-11-30,Punjab,Mansa,1
 2026-12-01,Haryana,Charkhi Dadri,1
+2026-12-01,Haryana,Faridabad,2
+2026-12-01,Haryana,Jhajjar,1
 2026-12-01,Haryana,Jind,1
 2026-12-01,Haryana,Rohtak,1
 2026-12-01,Punjab,Bathinda,1
@@ -1248,3 +1250,8 @@ date,state,district,fire_count
 2026-12-01,Punjab,S A S Nagar,1
 2026-12-01,Punjab,Sangrur,1
 2026-12-01,Punjab,Sri Muktsar Sahib,2
+2026-12-02,Haryana,Faridabad,1
+2026-12-02,Haryana,Gurugram,1
+2026-12-02,Haryana,Jhajjar,2
+2026-12-02,Haryana,Kurukshetra,2
+2026-12-02,Haryana,Sonipat,2
