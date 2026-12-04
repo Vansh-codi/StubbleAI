@@ -1,46 +1,46 @@
 prediction_date,state,district,risk_probability,risk_label,prediction_mode,fire_lag_1d,fire_lag_3d,fire_lag_7d,fire_mean_3d,fire_mean_7d,T2M,RH2M,WS2M,PRECTOTCORR,data_note
-2026-12-03,Haryana,Jhajjar,0.3461676305892607,Normal,Live-history,1.0,3.0,2.0,2.6666666666666665,2.7142857142857144,16.8,75,0.50116,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Haryana,Hisar,0.3285655963862557,Normal,Live-history,0.0,5.0,6.0,3.333333333333333,3.2857142857142856,17.3,74,0.748,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Haryana,Sirsa,0.3099534572867044,Normal,Live-history,0.0,0.0,2.0,0.0,2.142857142857143,17.9,72,1.00232,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Punjab,Amritsar,0.2961012977250592,Normal,Live-history,0.0,0.0,1.0,0.0,1.1428571428571428,15.6,78,0.49368,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Haryana,Faridabad,0.2925928379464215,Normal,Live-history,2.0,2.0,1.0,1.6666666666666667,1.4285714285714286,17.5,77,0.65076,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Punjab,Sri Muktsar Sahib,0.2651415814159952,Normal,Live-history,2.0,0.0,3.0,0.6666666666666666,2.142857142857143,17.6,78,0.90508,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Punjab,Patiala,0.2622702372321328,Normal,Live-history,1.0,1.0,3.0,0.6666666666666666,2.0,16.5,82,0.72556,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Haryana,Rohtak,0.25478029510127465,Normal,Live-history,1.0,0.0,6.0,0.3333333333333333,2.0,16.9,75,0.70312,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Punjab,Bathinda,0.2234958346434478,Normal,Live-history,1.0,3.0,2.0,1.3333333333333333,2.0,17.7,77,0.7779200000000001,0.1,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Punjab,Kapurthala,0.2204473273507862,Normal,Live-history,0.0,0.0,0.0,0.0,0.2857142857142857,16.2,77,0.62832,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Punjab,Tarn Taran,0.2174012123953648,Normal,Live-history,0.0,0.0,0.0,0.0,0.1428571428571428,16.2,77,0.56848,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Punjab,Gurdaspur,0.2081924369364527,Normal,Live-history,2.0,0.0,0.0,0.6666666666666666,0.2857142857142857,15.0,80,0.41888,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Punjab,Sangrur,0.2055835696779321,Normal,Live-history,1.0,0.0,4.0,0.3333333333333333,1.5714285714285714,17.0,81,0.8003600000000001,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Haryana,Jind,0.2039590987921833,Normal,Live-history,1.0,1.0,1.0,0.6666666666666666,0.8571428571428571,16.8,77,0.69564,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Punjab,Ludhiana,0.2033582180119546,Normal,Live-history,0.0,0.0,6.0,0.0,1.2857142857142858,16.8,77,0.75548,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Punjab,Fazilka,0.20020066239036233,Normal,Live-history,0.0,0.0,10.0,1.0,3.142857142857143,17.4,78,1.00232,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Punjab,Jalandhar,0.18933227502104275,Normal,Live-history,2.0,0.0,0.0,0.6666666666666666,1.2857142857142858,16.2,77,0.66572,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Haryana,Yamunanagar,0.1734171788710765,Normal,Live-history,0.0,1.0,0.0,0.3333333333333333,0.2857142857142857,16.1,80,0.8527199999999999,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Haryana,Charkhi Dadri,0.1725106295872753,Normal,Live-history,1.0,0.0,0.0,0.3333333333333333,0.2857142857142857,16.8,73,0.4488,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Haryana,Sonipat,0.16885255856469686,Normal,Live-history,0.0,3.0,1.0,1.3333333333333333,1.1428571428571428,16.5,75,0.81532,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Haryana,Palwal,0.16260991856962204,Normal,Live-history,0.0,2.0,0.0,0.6666666666666666,0.4285714285714285,17.0,77,0.65824,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Punjab,Moga,0.1620407110783361,Normal,Live-history,0.0,0.0,4.0,0.0,0.8571428571428571,17.2,79,0.8377600000000001,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Haryana,Rewari,0.16150689850993036,Normal,Live-history,0.0,0.0,0.0,0.0,0.0,16.7,77,0.3590399999999999,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Haryana,Gurugram,0.15739573059344544,Normal,Live-history,0.0,0.0,0.0,0.0,0.0,17.1,75,0.4488,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Haryana,Panipat,0.1564013969082556,Normal,Live-history,0.0,0.0,1.0,0.3333333333333333,0.5714285714285714,16.6,77,0.8003600000000001,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Haryana,Ambala,0.152283446941856,Normal,Live-history,0.0,5.0,0.0,1.6666666666666667,1.2857142857142858,16.3,74,0.98736,0.1,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Punjab,Ferozepur,0.146980469474457,Normal,Live-history,0.0,1.0,0.0,0.3333333333333333,0.4285714285714285,16.4,82,0.8452399999999999,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Punjab,Mansa,0.13355866852605314,Normal,Live-history,0.0,1.0,2.0,0.6666666666666666,0.7142857142857143,17.7,76,0.8527199999999999,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Punjab,Hoshiarpur,0.13311279990052574,Normal,Live-history,0.0,0.0,0.0,0.3333333333333333,0.2857142857142857,15.9,72,0.6358,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Haryana,Nuh,0.130576557650247,Normal,Live-history,0.0,0.0,0.0,0.0,0.0,17.2,73,0.57596,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Haryana,Kaithal,0.12637530169114078,Normal,Live-history,0.0,0.0,0.0,0.0,0.0,16.9,79,0.8676799999999999,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Haryana,Karnal,0.12401957231657555,Normal,Live-history,0.0,0.0,0.0,0.0,0.0,16.8,75,1.0546799999999998,0.2,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Punjab,Malerkotla,0.11931088962289776,Normal,Live-history,0.0,1.0,0.0,0.3333333333333333,0.1428571428571428,16.4,81,0.8602,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Punjab,Pathankot,0.11929690367970774,Normal,Live-history,0.0,0.0,0.0,0.0,0.0,14.5,78,0.62084,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Haryana,Fatehabad,0.1154625387106428,Normal,Live-history,0.0,0.0,0.0,0.3333333333333333,0.2857142857142857,17.7,75,0.73304,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Haryana,Bhiwani,0.10573055212763303,Normal,Live-history,0.0,0.0,2.0,0.0,0.5714285714285714,16.8,73,0.748,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Punjab,Fatehgarh Sahib,0.10527856555578616,Normal,Live-history,0.0,0.0,1.0,0.0,0.2857142857142857,16.3,77,1.06964,0.1,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Haryana,Mahendragarh,0.10181944731071749,Normal,Live-history,0.0,0.0,0.0,0.0,0.0,16.8,75,0.6358,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Punjab,Rupnagar,0.1011237946074845,Normal,Live-history,1.0,0.0,0.0,0.3333333333333333,0.1428571428571428,16.6,69,0.6732,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Punjab,S A S Nagar,0.09749176455985667,Normal,Live-history,1.0,0.0,0.0,0.3333333333333333,0.5714285714285714,16.1,74,1.28656,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Punjab,Faridkot,0.09732416766366991,Normal,Live-history,0.0,0.0,0.0,0.0,0.0,17.3,80,0.8901199999999999,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Haryana,Panchkula,0.09036439608604974,Normal,Live-history,0.0,0.0,0.0,0.0,0.0,15.7,71,0.9724,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Haryana,Kurukshetra,0.08643269853634161,Normal,Live-history,0.0,0.0,0.0,0.0,0.1428571428571428,16.4,79,0.935,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Punjab,Barnala,0.08238916433287681,Normal,Live-history,0.0,0.0,0.0,0.0,0.1428571428571428,16.7,83,0.7779200000000001,0.0,Current 2026 FIRMS history used for fire-history features.
-2026-12-03,Punjab,Shahid Bhagat Singh Nagar,0.08221058375210509,Normal,Live-history,0.0,0.0,0.0,0.0,0.1428571428571428,16.0,76,0.94248,0.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Haryana,Jhajjar,0.32107082696780287,Normal,Live-history,2.0,4.0,5.0,2.333333333333333,2.7142857142857144,16.5,76,0.83028,0.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Haryana,Sirsa,0.3031339904559058,Normal,Live-history,0.0,0.0,1.0,0.0,1.8571428571428568,17.8,73,1.22672,0.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Haryana,Hisar,0.2608566568921545,Normal,Live-history,0.0,5.0,5.0,1.6666666666666667,2.4285714285714284,17.2,75,1.0546799999999998,0.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Punjab,Amritsar,0.25853292636242897,Normal,Live-history,0.0,0.0,2.0,0.0,1.0,14.5,86,0.6806800000000001,0.1,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Haryana,Jind,0.2354052928942215,Normal,Live-history,0.0,0.0,1.0,0.3333333333333333,0.7142857142857143,16.3,79,0.92004,0.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Haryana,Faridabad,0.2254893711017435,Normal,Live-history,1.0,1.0,2.0,1.3333333333333333,1.4285714285714286,17.3,74,0.7180799999999999,0.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Haryana,Sonipat,0.21747550808513316,Normal,Live-history,2.0,1.0,3.0,1.0,1.2857142857142858,16.0,79,0.8976,0.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Punjab,Patiala,0.21317380025913416,Normal,Live-history,0.0,0.0,1.0,0.3333333333333333,1.5714285714285714,15.2,86,0.8901199999999999,0.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Punjab,Bathinda,0.19723541307232265,Normal,Live-history,0.0,0.0,1.0,0.3333333333333333,1.7142857142857142,17.1,79,0.88264,0.4,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Haryana,Panipat,0.1940999508150732,Normal,Live-history,0.0,1.0,2.0,0.3333333333333333,0.4285714285714285,15.7,82,0.8751599999999999,0.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Haryana,Kurukshetra,0.17870145330653486,Normal,Live-history,2.0,0.0,1.0,0.6666666666666666,0.4285714285714285,14.9,85,0.8602,0.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Haryana,Karnal,0.16909648318705942,Normal,Live-history,0.0,0.0,0.0,0.0,0.0,15.5,82,0.94996,0.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Haryana,Rohtak,0.1669566288633951,Normal,Live-history,0.0,0.0,4.0,0.3333333333333333,1.1428571428571428,16.5,76,0.92004,0.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Haryana,Palwal,0.1612480607361771,Normal,Live-history,0.0,0.0,0.0,0.0,0.4285714285714285,16.8,78,0.61336,0.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Haryana,Fatehabad,0.16004438414150665,Normal,Live-history,0.0,1.0,0.0,0.3333333333333333,0.2857142857142857,17.2,77,1.07712,0.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Haryana,Yamunanagar,0.15881210822443523,Normal,Live-history,0.0,0.0,0.0,0.0,0.2857142857142857,14.6,84,0.62832,0.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Haryana,Ambala,0.15721172745720358,Normal,Live-history,0.0,0.0,0.0,0.0,1.2857142857142858,15.1,78,0.8377600000000001,0.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Punjab,Hoshiarpur,0.1530625639651949,Normal,Live-history,0.0,1.0,0.0,0.3333333333333333,0.2857142857142857,14.8,75,0.61336,0.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Punjab,Jalandhar,0.15117768444056412,Normal,Live-history,0.0,0.0,0.0,0.6666666666666666,1.2857142857142858,14.9,83,0.81532,0.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Punjab,Barnala,0.14932582145724987,Normal,Live-history,0.0,0.0,1.0,0.0,0.1428571428571428,15.6,85,0.61336,0.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Punjab,Tarn Taran,0.14841842539650196,Normal,Live-history,0.0,0.0,0.0,0.0,0.1428571428571428,15.3,83,0.65824,1.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Punjab,Fazilka,0.1471829542357402,Normal,Live-history,0.0,3.0,3.0,1.0,1.7142857142857142,17.2,79,1.2117600000000002,0.2,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Punjab,Ludhiana,0.14451340046423589,Normal,Live-history,0.0,0.0,2.0,0.0,0.4285714285714285,15.6,77,0.65076,0.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Punjab,Kapurthala,0.13953038606070595,Normal,Live-history,0.0,0.0,0.0,0.0,0.2857142857142857,15.1,84,0.72556,0.7,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Punjab,Shahid Bhagat Singh Nagar,0.1388123058854699,Normal,Live-history,0.0,0.0,1.0,0.0,0.1428571428571428,14.5,79,0.8377600000000001,0.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Punjab,Sangrur,0.13634932407681885,Normal,Live-history,0.0,0.0,4.0,0.3333333333333333,1.0,16.0,84,0.79288,0.2,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Haryana,Panchkula,0.132228109882725,Normal,Live-history,0.0,0.0,0.0,0.0,0.0,15.0,76,0.64328,0.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Punjab,Rupnagar,0.12597468405418308,Normal,Live-history,0.0,0.0,0.0,0.3333333333333333,0.1428571428571428,15.1,77,0.50864,0.1,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Punjab,Sri Muktsar Sahib,0.1193570418718071,Normal,Live-history,0.0,0.0,8.0,0.6666666666666666,1.7142857142857142,17.2,81,1.0846,0.2,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Punjab,Gurdaspur,0.11893485575282811,Normal,Live-history,0.0,0.0,0.0,0.6666666666666666,0.2857142857142857,13.8,87,0.94248,0.7,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Haryana,Kaithal,0.11661757101479035,Normal,Live-history,0.0,0.0,0.0,0.0,0.0,15.7,83,0.90508,0.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Punjab,Moga,0.11322241338171019,Normal,Live-history,0.0,0.0,1.0,0.0,0.2857142857142857,16.0,82,0.70312,0.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Punjab,Fatehgarh Sahib,0.11115115699324475,Normal,Live-history,0.0,0.0,0.0,0.0,0.1428571428571428,15.0,81,0.8976,0.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Punjab,S A S Nagar,0.10635827628102806,Normal,Live-history,0.0,0.0,0.0,0.3333333333333333,0.5714285714285714,14.9,77,0.97988,0.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Punjab,Mansa,0.10464133252820502,Normal,Live-history,0.0,1.0,0.0,0.3333333333333333,0.4285714285714285,17.1,78,0.99484,0.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Punjab,Ferozepur,0.10388623586354898,Normal,Live-history,0.0,0.0,1.0,0.0,0.4285714285714285,15.6,86,0.74052,0.5,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Haryana,Charkhi Dadri,0.10290240063739654,Normal,Live-history,0.0,0.0,1.0,0.3333333333333333,0.2857142857142857,16.8,73,0.99484,0.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Punjab,Malerkotla,0.09458744874070592,Normal,Live-history,0.0,0.0,0.0,0.0,0.1428571428571428,15.4,84,0.7779200000000001,0.4,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Punjab,Faridkot,0.07574272694866782,Normal,Live-history,0.0,0.0,0.0,0.0,0.0,16.3,84,0.77044,0.7,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Haryana,Gurugram,0.07155636837758038,Normal,Live-history,1.0,0.0,0.0,0.3333333333333333,0.1428571428571428,16.6,76,0.6732,0.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Haryana,Bhiwani,0.07029082451135647,Normal,Live-history,0.0,0.0,2.0,0.0,0.2857142857142857,16.9,72,1.09956,0.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Haryana,Rewari,0.06122373969891206,Normal,Live-history,0.0,0.0,0.0,0.0,0.0,16.7,77,0.8003600000000001,0.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Haryana,Mahendragarh,0.05480133607775075,Normal,Live-history,0.0,0.0,0.0,0.0,0.0,17.1,75,1.01728,0.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Haryana,Nuh,0.037258923561095225,Normal,Live-history,0.0,0.0,0.0,0.0,0.0,17.1,75,0.72556,0.0,Current 2026 FIRMS history used for fire-history features.
+2026-12-04,Punjab,Pathankot,0.03380221553100438,Normal,Live-history,0.0,0.0,0.0,0.0,0.0,13.3,81,1.0846,0.3,Current 2026 FIRMS history used for fire-history features.
