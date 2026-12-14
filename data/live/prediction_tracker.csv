@@ -2654,7 +2654,7 @@ prediction_date,state,district,risk_probability,risk_label,fire_lag_1d,fire_lag_
 2026-12-12,Haryana,Charkhi Dadri,0.0442902204577816,Normal,0.0,0.0,0.0,0.0,0.0,16.5,86,1.4212,0.3,,,Pending,Pending
 2026-12-12,Haryana,Nuh,0.0378481015785582,Normal,0.0,0.0,0.0,0.0,0.0,17.8,86,1.21924,3.1,,,Pending,Pending
 2026-12-12,Haryana,Mahendragarh,0.0290928877903751,Normal,0.0,0.0,0.0,0.0,0.0,16.7,85,1.37632,1.2,,,Pending,Pending
-2026-12-13,Haryana,Jhajjar,0.3288421681385003,Normal,1.0,2.0,1.0,1.3333333333333333,1.7142857142857142,14.3,76,1.57828,0.0,,,Pending,Pending
+2026-12-13,Haryana,Jhajjar,0.3288421681385003,Normal,1.0,2.0,1.0,1.3333333333333333,1.7142857142857142,14.3,76,1.57828,0.0,1.0,Normal,Correct,True Negative
 2026-12-13,Haryana,Hisar,0.2686550793736882,Normal,2.0,0.0,2.0,1.0,1.0,14.2,75,1.33144,0.0,,,Pending,Pending
 2026-12-13,Punjab,Fazilka,0.2072620852707194,Normal,0.0,0.0,0.0,0.0,1.0,13.2,76,0.92004,0.0,,,Pending,Pending
 2026-12-13,Punjab,Kapurthala,0.1939918572202537,Normal,0.0,0.0,0.0,0.0,0.0,11.9,83,1.11452,0.0,,,Pending,Pending
@@ -2662,14 +2662,14 @@ prediction_date,state,district,risk_probability,risk_label,fire_lag_1d,fire_lag_
 2026-12-13,Punjab,Amritsar,0.1738215248495004,Normal,0.0,0.0,0.0,0.0,0.1428571428571428,11.8,80,1.10704,0.0,,,Pending,Pending
 2026-12-13,Haryana,Karnal,0.1735038855019759,Normal,0.0,0.0,0.0,0.0,0.8571428571428571,13.5,79,2.244,0.0,,,Pending,Pending
 2026-12-13,Haryana,Rohtak,0.1677694112198449,Normal,0.0,0.0,0.0,0.0,0.7142857142857143,14.4,75,1.7204,0.0,,,Pending,Pending
-2026-12-13,Haryana,Faridabad,0.1665684084828562,Normal,0.0,0.0,2.0,0.3333333333333333,1.0,15.2,73,1.9074,0.0,,,Pending,Pending
+2026-12-13,Haryana,Faridabad,0.1665684084828562,Normal,0.0,0.0,2.0,0.3333333333333333,1.0,15.2,73,1.9074,0.0,1.0,Normal,Correct,True Negative
 2026-12-13,Haryana,Jind,0.1553485852747703,Normal,0.0,0.0,0.0,0.0,0.2857142857142857,13.8,76,1.63064,0.0,,,Pending,Pending
 2026-12-13,Punjab,Tarn Taran,0.1446879562763168,Normal,0.0,0.0,0.0,0.0,0.0,12.1,80,1.24168,0.0,,,Pending,Pending
 2026-12-13,Punjab,Jalandhar,0.1394937548279586,Normal,0.0,0.0,0.0,0.0,0.2857142857142857,11.8,84,1.03972,0.0,,,Pending,Pending
 2026-12-13,Haryana,Sirsa,0.134599080616678,Normal,0.0,0.0,0.0,0.0,0.0,13.8,74,1.0846,0.0,,,Pending,Pending
 2026-12-13,Punjab,Ferozepur,0.1317482310005951,Normal,0.0,0.0,0.0,0.0,0.0,12.3,81,1.09208,0.0,,,Pending,Pending
 2026-12-13,Punjab,Hoshiarpur,0.1274301677443932,Normal,0.0,0.0,0.0,0.0,0.1428571428571428,11.5,86,0.80784,0.0,,,Pending,Pending
-2026-12-13,Haryana,Panipat,0.1273785821962433,Normal,0.0,0.0,0.0,0.0,0.2857142857142857,13.8,77,1.96724,0.0,4.0,Elevated,Incorrect,False Negative
+2026-12-13,Haryana,Panipat,0.1273785821962433,Normal,0.0,0.0,0.0,0.0,0.2857142857142857,13.8,77,1.96724,0.0,5.0,Elevated,Incorrect,False Negative
 2026-12-13,Punjab,Patiala,0.1231171920972174,Normal,0.0,0.0,0.0,0.0,0.1428571428571428,12.9,83,1.87748,0.0,,,Pending,Pending
 2026-12-13,Punjab,Sri Muktsar Sahib,0.1213495483076649,Normal,0.0,0.0,0.0,0.0,0.0,13.2,76,1.11452,0.0,,,Pending,Pending
 2026-12-13,Haryana,Yamunanagar,0.1161841333319701,Normal,0.0,0.0,0.0,0.0,0.1428571428571428,12.6,83,1.6904799999999998,0.0,,,Pending,Pending
@@ -2685,7 +2685,7 @@ prediction_date,state,district,risk_probability,risk_label,fire_lag_1d,fire_lag_
 2026-12-13,Punjab,S A S Nagar,0.0926696020361145,Normal,0.0,0.0,0.0,0.0,0.2857142857142857,12.2,85,2.38612,0.0,,,Pending,Pending
 2026-12-13,Punjab,Faridkot,0.0899755765962428,Normal,0.0,0.0,0.0,0.0,0.0,12.7,79,1.1893200000000002,0.0,,,Pending,Pending
 2026-12-13,Punjab,Ludhiana,0.0879209321379098,Normal,0.0,0.0,0.0,0.0,0.0,12.0,84,1.36136,0.0,,,Pending,Pending
-2026-12-13,Punjab,Bathinda,0.0875555009680073,Normal,1.0,0.0,0.0,0.3333333333333333,0.1428571428571428,13.4,75,1.32396,0.0,,,Pending,Pending
+2026-12-13,Punjab,Bathinda,0.0875555009680073,Normal,1.0,0.0,0.0,0.3333333333333333,0.1428571428571428,13.4,75,1.32396,0.0,2.0,Normal,Correct,True Negative
 2026-12-13,Haryana,Bhiwani,0.0868553280148877,Normal,0.0,0.0,0.0,0.0,0.0,14.2,74,1.32396,0.0,,,Pending,Pending
 2026-12-13,Haryana,Gurugram,0.0853507461453885,Normal,0.0,0.0,0.0,0.0,0.2857142857142857,14.0,78,1.46608,0.0,,,Pending,Pending
 2026-12-13,Haryana,Panchkula,0.0849773616712843,Normal,0.0,0.0,0.0,0.0,0.0,11.3,72,1.77276,0.0,,,Pending,Pending
@@ -2707,7 +2707,7 @@ prediction_date,state,district,risk_probability,risk_label,fire_lag_1d,fire_lag_
 2026-12-14,Punjab,Kapurthala,0.208347911256336,Normal,0.0,0.0,0.0,0.0,0.0,11.4,84,0.94996,0.0,,,Pending,Pending
 2026-12-14,Haryana,Karnal,0.2005058639611106,Normal,0.0,0.0,2.0,0.0,0.8571428571428571,12.8,76,2.618,0.0,,,Pending,Pending
 2026-12-14,Punjab,Gurdaspur,0.1982754099973765,Normal,0.0,0.0,0.0,0.0,0.1428571428571428,10.4,85,0.41888,0.0,,,Pending,Pending
-2026-12-14,Haryana,Panipat,0.1812735416891702,Normal,0.0,0.0,2.0,0.0,0.2857142857142857,13.0,71,2.30384,0.0,,,Pending,Pending
+2026-12-14,Haryana,Panipat,0.1812735416891702,Normal,0.0,0.0,2.0,0.0,0.2857142857142857,13.0,71,2.30384,0.0,2.0,Normal,Correct,True Negative
 2026-12-14,Haryana,Faridabad,0.1773852844127853,Normal,0.0,1.0,2.0,0.3333333333333333,0.7142857142857143,14.1,66,2.04952,0.0,,,Pending,Pending
 2026-12-14,Punjab,Jalandhar,0.1738666857818316,Normal,0.0,0.0,2.0,0.0,0.2857142857142857,11.3,85,0.91256,0.0,,,Pending,Pending
 2026-12-14,Punjab,Amritsar,0.1668045696591547,Normal,0.0,0.0,0.0,0.0,0.1428571428571428,11.1,80,0.92752,0.0,,,Pending,Pending
@@ -2717,8 +2717,8 @@ prediction_date,state,district,risk_probability,risk_label,fire_lag_1d,fire_lag_
 2026-12-14,Punjab,Patiala,0.1460439066114063,Normal,0.0,0.0,1.0,0.0,0.1428571428571428,12.3,79,2.10936,0.0,,,Pending,Pending
 2026-12-14,Punjab,Tarn Taran,0.1435196451892723,Normal,0.0,0.0,0.0,0.0,0.0,11.8,79,1.37632,0.0,,,Pending,Pending
 2026-12-14,Haryana,Kurukshetra,0.1311310412702316,Normal,0.0,0.0,0.0,0.0,0.0,12.5,79,2.41604,0.0,,,Pending,Pending
-2026-12-14,Haryana,Sonipat,0.1239269700351411,Normal,0.0,0.0,2.0,0.0,0.2857142857142857,12.9,68,2.03456,0.0,,,Pending,Pending
-2026-12-14,Punjab,Ferozepur,0.121342881249501,Normal,0.0,0.0,0.0,0.0,0.0,11.7,80,1.17436,0.0,,,Pending,Pending
+2026-12-14,Haryana,Sonipat,0.1239269700351411,Normal,0.0,0.0,2.0,0.0,0.2857142857142857,12.9,68,2.03456,0.0,1.0,Normal,Correct,True Negative
+2026-12-14,Punjab,Ferozepur,0.121342881249501,Normal,0.0,0.0,0.0,0.0,0.0,11.7,80,1.17436,0.0,1.0,Normal,Correct,True Negative
 2026-12-14,Haryana,Yamunanagar,0.1208466358123349,Normal,0.0,0.0,1.0,0.0,0.1428571428571428,12.1,77,1.9822,0.0,,,Pending,Pending
 2026-12-14,Punjab,S A S Nagar,0.1203021803255379,Normal,0.0,0.0,2.0,0.0,0.2857142857142857,11.9,77,2.81248,0.0,,,Pending,Pending
 2026-12-14,Haryana,Kaithal,0.1170855473979382,Normal,0.0,0.0,0.0,0.0,0.1428571428571428,12.5,77,2.19164,0.0,,,Pending,Pending
@@ -2731,7 +2731,7 @@ prediction_date,state,district,risk_probability,risk_label,fire_lag_1d,fire_lag_
 2026-12-14,Punjab,Sangrur,0.0979959562464906,Normal,0.0,0.0,1.0,0.0,0.1428571428571428,12.3,77,1.75032,0.0,,,Pending,Pending
 2026-12-14,Punjab,Fatehgarh Sahib,0.0907966167267986,Normal,0.0,0.0,0.0,0.3333333333333333,0.2857142857142857,11.9,81,2.23652,0.0,,,Pending,Pending
 2026-12-14,Punjab,Ludhiana,0.0893717853663598,Normal,0.0,0.0,0.0,0.0,0.0,11.8,81,1.40624,0.0,,,Pending,Pending
-2026-12-14,Haryana,Panchkula,0.0860860823847763,Normal,0.0,0.0,0.0,0.0,0.0,10.9,66,2.13928,0.0,,,Pending,Pending
+2026-12-14,Haryana,Panchkula,0.0860860823847763,Normal,0.0,0.0,0.0,0.0,0.0,10.9,66,2.13928,0.0,1.0,Normal,Correct,True Negative
 2026-12-14,Haryana,Bhiwani,0.0837695830763504,Normal,0.0,0.0,0.0,0.0,0.0,13.0,65,1.5184399999999998,0.0,,,Pending,Pending
 2026-12-14,Haryana,Gurugram,0.083115519504194,Normal,0.0,0.0,1.0,0.0,0.2857142857142857,12.8,70,1.62316,0.0,,,Pending,Pending
 2026-12-14,Punjab,Faridkot,0.0823322121166062,Normal,0.0,0.0,0.0,0.0,0.0,12.2,77,1.28656,0.0,,,Pending,Pending
@@ -2744,3 +2744,48 @@ prediction_date,state,district,risk_probability,risk_label,fire_lag_1d,fire_lag_
 2026-12-14,Haryana,Charkhi Dadri,0.0471759761401203,Normal,0.0,0.0,0.0,0.0,0.0,12.8,67,1.66804,0.0,,,Pending,Pending
 2026-12-14,Haryana,Mahendragarh,0.0450154279977373,Normal,0.0,0.0,0.0,0.0,0.0,12.8,66,1.3464,0.0,,,Pending,Pending
 2026-12-14,Haryana,Nuh,0.0361887008192495,Normal,0.0,0.0,0.0,0.0,0.0,13.5,65,1.85504,0.0,,,Pending,Pending
+2026-12-15,Punjab,Mansa,0.4368713104439405,Elevated,0.0,0.0,0.0,5.0,2.142857142857143,13.0,69,1.09208,0.0,,,Pending,Pending
+2026-12-15,Haryana,Jhajjar,0.3504438340459543,Normal,1.0,1.0,4.0,1.3333333333333333,1.8571428571428568,12.7,70,1.30152,0.0,,,Pending,Pending
+2026-12-15,Haryana,Panipat,0.306677692536179,Normal,5.0,0.0,0.0,1.6666666666666667,0.7142857142857143,12.6,72,1.96724,0.0,,,Pending,Pending
+2026-12-15,Punjab,Fazilka,0.2586878926975104,Normal,0.0,0.0,0.0,0.0,0.7142857142857143,13.4,66,0.50864,0.0,,,Pending,Pending
+2026-12-15,Haryana,Hisar,0.2550889728825402,Normal,0.0,2.0,1.0,1.3333333333333333,0.8571428571428571,13.3,68,0.99484,0.0,,,Pending,Pending
+2026-12-15,Punjab,Kapurthala,0.2302737073226755,Normal,0.0,0.0,0.0,0.0,0.0,11.2,75,0.72556,0.0,,,Pending,Pending
+2026-12-15,Punjab,Ferozepur,0.22641762689915,Normal,0.0,0.0,0.0,0.0,0.0,11.8,77,0.5236,0.0,,,Pending,Pending
+2026-12-15,Punjab,Bathinda,0.2223284434356237,Normal,2.0,1.0,0.0,1.0,0.4285714285714285,13.1,70,0.92004,0.0,,,Pending,Pending
+2026-12-15,Punjab,Amritsar,0.1974200184575212,Normal,0.0,0.0,1.0,0.0,0.1428571428571428,10.6,75,0.7854,0.0,,,Pending,Pending
+2026-12-15,Punjab,Gurdaspur,0.1947186251311128,Normal,0.0,0.0,1.0,0.0,0.1428571428571428,9.7,78,0.39644,0.0,,,Pending,Pending
+2026-12-15,Punjab,Sri Muktsar Sahib,0.1770042752311962,Normal,0.0,0.0,0.0,1.0,0.4285714285714285,13.0,69,0.6732,0.0,,,Pending,Pending
+2026-12-15,Punjab,Tarn Taran,0.1703145223009489,Normal,0.0,0.0,0.0,0.0,0.0,11.5,80,0.77044,0.0,,,Pending,Pending
+2026-12-15,Haryana,Karnal,0.1662042700117129,Normal,0.0,0.0,3.0,0.0,0.5714285714285714,12.3,74,2.27392,0.0,,,Pending,Pending
+2026-12-15,Haryana,Sirsa,0.1546611001136439,Normal,0.0,0.0,0.0,0.3333333333333333,0.1428571428571428,13.5,62,0.81532,0.0,,,Pending,Pending
+2026-12-15,Haryana,Faridabad,0.1512608530515307,Normal,1.0,0.0,2.0,0.3333333333333333,0.5714285714285714,13.7,69,1.72788,0.0,,,Pending,Pending
+2026-12-15,Punjab,Jalandhar,0.1510180167703855,Normal,0.0,0.0,0.0,0.0,0.0,10.9,77,0.91256,0.0,,,Pending,Pending
+2026-12-15,Haryana,Rohtak,0.1503992885993202,Normal,0.0,0.0,3.0,0.0,0.4285714285714285,13.1,70,1.36136,0.0,,,Pending,Pending
+2026-12-15,Haryana,Jind,0.1435864320877501,Normal,0.0,0.0,2.0,0.0,0.2857142857142857,13.0,69,1.41372,0.0,,,Pending,Pending
+2026-12-15,Punjab,Patiala,0.1435496018466661,Normal,0.0,0.0,0.0,0.0,0.0,11.7,79,1.81764,0.0,,,Pending,Pending
+2026-12-15,Punjab,Faridkot,0.136989463078808,Normal,0.0,0.0,0.0,0.0,0.0,12.4,76,0.6732,0.0,,,Pending,Pending
+2026-12-15,Punjab,Fatehgarh Sahib,0.1258719016555981,Normal,0.0,1.0,1.0,0.3333333333333333,0.2857142857142857,11.1,74,2.02708,0.0,,,Pending,Pending
+2026-12-15,Punjab,Moga,0.1219345990093352,Normal,0.0,0.0,0.0,0.0,0.0,12.2,76,0.77044,0.0,,,Pending,Pending
+2026-12-15,Punjab,Hoshiarpur,0.1182378942750328,Normal,0.0,0.0,1.0,0.0,0.1428571428571428,10.8,70,0.73304,0.0,,,Pending,Pending
+2026-12-15,Haryana,Fatehabad,0.1152696097451263,Normal,0.0,0.0,0.0,0.3333333333333333,0.1428571428571428,13.3,70,1.11452,0.0,,,Pending,Pending
+2026-12-15,Haryana,Ambala,0.11124933452127,Normal,0.0,0.0,0.0,0.0,0.0,11.9,67,2.5058,0.0,,,Pending,Pending
+2026-12-15,Haryana,Yamunanagar,0.1105463922480195,Normal,0.0,0.0,0.0,0.0,0.0,11.1,73,1.55584,0.0,,,Pending,Pending
+2026-12-15,Haryana,Kurukshetra,0.1094801341354144,Normal,0.0,0.0,0.0,0.0,0.0,11.7,74,2.1617200000000003,0.0,,,Pending,Pending
+2026-12-15,Punjab,Ludhiana,0.105452801583276,Normal,0.0,0.0,0.0,0.0,0.0,11.2,76,1.20428,0.0,,,Pending,Pending
+2026-12-15,Haryana,Kaithal,0.1027595745262492,Normal,0.0,0.0,0.0,0.0,0.1428571428571428,12.1,77,1.82512,0.0,,,Pending,Pending
+2026-12-15,Punjab,Barnala,0.0963086674312269,Normal,0.0,0.0,0.0,0.0,0.0,11.6,80,1.01728,0.0,,,Pending,Pending
+2026-12-15,Punjab,S A S Nagar,0.0956638707346229,Normal,0.0,0.0,0.0,0.0,0.0,11.2,73,2.52076,0.0,,,Pending,Pending
+2026-12-15,Punjab,Malerkotla,0.0930501420954101,Normal,0.0,0.0,0.0,0.0,0.0,11.2,80,1.35388,0.0,,,Pending,Pending
+2026-12-15,Haryana,Gurugram,0.0901599013460575,Normal,0.0,0.0,1.0,0.0,0.1428571428571428,12.5,70,1.31648,0.0,,,Pending,Pending
+2026-12-15,Haryana,Bhiwani,0.0874557482471289,Normal,0.0,0.0,0.0,0.0,0.0,12.7,61,1.1893200000000002,0.0,,,Pending,Pending
+2026-12-15,Haryana,Sonipat,0.0829167576929386,Normal,0.0,0.0,0.0,0.0,0.0,12.7,70,1.63812,0.0,,,Pending,Pending
+2026-12-15,Punjab,Sangrur,0.0768258997085676,Normal,0.0,0.0,0.0,0.0,0.0,12.1,77,1.2716,0.0,,,Pending,Pending
+2026-12-15,Haryana,Panchkula,0.0767373318532649,Normal,0.0,0.0,0.0,0.0,0.0,10.9,59,1.86252,0.0,,,Pending,Pending
+2026-12-15,Punjab,Shahid Bhagat Singh Nagar,0.0707122704628722,Normal,0.0,0.0,0.0,0.0,0.0,11.0,72,1.46608,0.0,,,Pending,Pending
+2026-12-15,Haryana,Palwal,0.0687733849104564,Normal,0.0,0.0,0.0,0.0,0.1428571428571428,12.9,69,1.50348,0.0,,,Pending,Pending
+2026-12-15,Punjab,Rupnagar,0.068126804139842,Normal,0.0,0.0,0.0,0.0,0.0,11.3,76,1.26412,0.0,,,Pending,Pending
+2026-12-15,Punjab,Pathankot,0.0645414188630779,Normal,0.0,0.0,0.0,0.0,0.0,9.7,79,0.8003600000000001,0.0,,,Pending,Pending
+2026-12-15,Haryana,Rewari,0.046184936023799,Normal,0.0,0.0,0.0,0.0,0.0,12.9,63,1.32396,0.0,,,Pending,Pending
+2026-12-15,Haryana,Mahendragarh,0.0449395352264726,Normal,0.0,0.0,0.0,0.0,0.0,12.7,60,1.28656,0.0,,,Pending,Pending
+2026-12-15,Haryana,Charkhi Dadri,0.0355556548392867,Normal,0.0,0.0,0.0,0.0,0.0,12.8,62,1.309,0.0,,,Pending,Pending
+2026-12-15,Haryana,Nuh,0.0335670409875564,Normal,0.0,0.0,0.0,0.0,0.0,13.3,63,1.36884,0.0,,,Pending,Pending
