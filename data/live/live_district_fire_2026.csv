@@ -1336,9 +1336,12 @@ date,state,district,fire_count
 2026-12-15,Punjab,Amritsar,1
 2026-12-15,Punjab,Bathinda,2
 2026-12-15,Punjab,Jalandhar,1
-2026-12-16,Haryana,Hisar,1
-2026-12-16,Haryana,Panipat,1
+2026-12-16,Haryana,Faridabad,1
+2026-12-16,Haryana,Hisar,2
+2026-12-16,Haryana,Jhajjar,3
+2026-12-16,Haryana,Panipat,2
 2026-12-16,Punjab,Amritsar,1
+2026-12-16,Punjab,Bathinda,1
 2026-12-16,Punjab,Ferozepur,1
 2026-12-16,Punjab,Jalandhar,1
 2026-12-16,Punjab,Kapurthala,1
